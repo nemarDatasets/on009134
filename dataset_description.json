@@ -23,7 +23,7 @@
     "https://doi.org/10.1167/jov.26.8.4",
     "https://osf.io/x6fv9/"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds009134.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on009134",
   "GeneratedBy": [
     {
       "Name": "PsychoPy",
@@ -47,5 +47,6 @@
       "URL": "https://openneuro.org/datasets/ds009134/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
