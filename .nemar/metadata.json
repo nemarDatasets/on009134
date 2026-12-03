@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on009134",
-  "source": "openneuro",
-  "source_id": "ds009134",
+  "pipeline_stage": "validated",
   "title": "The neural processes of illusory occlusion in object recognition",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Almudena Ramírez-Haro": {},
     "Denise Moerel": {},
@@ -11,30 +11,77 @@
     "Manuel Varlet": {},
     "Tijl Grootswagers": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009134.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1167/jov.26.8.4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009134",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009134",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.10.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "This research was supported by Australian Research Council grants DE230100380 (TG) and ARC DP220103047 (MV)."
+      "funder_name": "Supported by the Commonwealth through an Australian Government Research Training Program Scholarship [https://doi.org/10.82133/C42F-K220]."
     },
     {
-      "funder_name": "Supported by the Commonwealth through an Australian Government Research Training Program Scholarship [https://doi.org/10.82133/C42F-K220]."
+      "funder_name": "Australian Research Council",
+      "award_number": "DE230100380"
+    },
+    {
+      "funder_name": "Australian Research Council",
+      "award_number": "DP220103047"
     }
   ],
-  "acknowledgements": "We thank our participants and funding sources."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "23.44 GB (29 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 30 participants examining how the brain combines perceptual grouping, through Kanizsa-shape occluders, with the filling-in of partial object images during object recognition. Participants viewed a fast-rate stream of Kanizsa shapes containing partial images and pressed a button when they saw a target (a Kanizsa shape without a partial image). The dataset accompanies two behavioural experiments and one EEG experiment on the neural dynamics of illusory occlusion.",
+  "methods_description": "EEG was recorded from 30 participants during a fast-rate visual stream of Kanizsa shapes with partial images. Participants pressed a button whenever a target (a Kanizsa shape without a partial image) appeared. The experiment was programmed with PsychoPy, and the data were preprocessed and analysed with MNE-Python.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "illusory occlusion"
+    },
+    {
+      "term": "Kanizsa shapes"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "perceptual grouping"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
+  "source_hash": "b8d2b4b9be12c0fc1b55f052f33821d5dcb868dc36e771e832990190bc9e4b6d"
 }
