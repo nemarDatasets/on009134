@@ -6,6 +6,22 @@
   "methods_description": "EEG was recorded from 30 participants during a fast-rate visual stream of Kanizsa shapes with partial images. Participants pressed a button when they detected a target Kanizsa shape without a partial image. The experiment was programmed in PsychoPy, and data were preprocessed and analysed with MNE-Python.",
   "license": "CC0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "23.4 GB (29 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "b8d2b4b9be12c0fc1b55f052f33821d5dcb868dc36e771e832990190bc9e4b6d",
   "authors": {
     "Almudena Ramírez-Haro": {},
     "Denise Moerel": {},
@@ -69,21 +85,5 @@
       "funder_name": "Australian Research Council",
       "award_number": "DP220103047"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "23.44 GB (29 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "b8d2b4b9be12c0fc1b55f052f33821d5dcb868dc36e771e832990190bc9e4b6d"
+  ]
 }
